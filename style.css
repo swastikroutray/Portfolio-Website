@@ -3,7 +3,7 @@
 :root{
     --text-color: #1a1c20;
     --link-color: #4a76ee;
-    --background-color: #eeeff1;
+    --background-color: white;
 }
 *{
     margin: 0;
@@ -16,6 +16,8 @@ html{
 body{
     font-family: 'Poppins', sans-serif;
     background-color: var(--background-color);
+    max-width: 1400px;
+    margin: 0 auto;
 }
 a{
     color: var(--link-color);
@@ -142,6 +144,14 @@ nav .right a span{
     flex-direction: column;
     align-items: center;
     gap: 50px;
+    padding: 0 50px;
+}
+.project-section .group a{
+    text-decoration: none;
+    color: black;
+}
+.project-section .group a:hover{
+    color: var(--link-color);
 }
 .project-section .group .project-name{
     text-align: center;
@@ -187,7 +197,6 @@ nav .right a span{
 }
 .project-details .group .text{
     flex: 8;
-
 }
 .project-section .group .project-name3 img{
     width: 200px;
@@ -218,6 +227,51 @@ nav .right a span{
 .more-name a:hover{
     background-color: var(--link-color);
     transform: translateY(-3px);
+}
+/* SECTION 4: Contact */
+.contact-section{
+    padding: 0 50px;
+    margin-bottom: 100px;
+
+}
+.contact-section h2{
+    font-size: 35px;
+}
+.contact-section .group{
+    display: flex;
+    gap: 50px;
+}
+.contact-section .group .text{
+    flex: 3;
+    margin-top: 20px;
+}
+.contact-section .group form{
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+}
+.contact-section .group form input,
+.contact-section .group form textarea{
+    font-family: 'Poppins' , sans-serif;
+    border: 2px solid rgb(209, 209, 209);
+    background-color: transparent;
+    padding: 10px;
+    margin-bottom: 15px;
+    outline: none;
+    resize: none;
+}
+.contact-section .group form button{
+    font-size: 16px;
+    font-family: 'Poppins' , sans-serif;
+    background-color: black;
+    border: none;
+    height: 50px;
+    color: white;
+    cursor: pointer;
+    transition: 0.1s;
+}
+.contact-section .group form button:hover{
+    background-color: rgb(49, 47, 47);
 }
 @media (max-width: 850px){
     /*SECTION 1: Hero*/
@@ -252,6 +306,10 @@ nav .right a span{
     .project-section3 .group{
         flex-direction: column;
     }
+    /*SECTION 4: Contact*/
+    .contact-section .group{
+        flex-direction: column;
+    }
 }
 @media(max-width: 600px){
     /* NAVBAR */
@@ -282,5 +340,13 @@ nav .right a span{
     }
     .skills-section .cells .cell{
         font-size: 16px;
+    }
+    /*SECTION 3: Project*/
+    .project-section{
+        padding: 0 20px;
+    }
+    /*SECTION 4: Contact*/
+    .contact-section{
+        padding: 0 20px;
     }
 }
