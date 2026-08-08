@@ -162,7 +162,7 @@ nav .right a span{
 
 }
 .project-section .group .project-name img{
-    width: 400px;
+    width: 350px;
     aspect-ratio: 16/9;
     object-fit: cover;
     border-radius: 10px;
@@ -181,7 +181,7 @@ nav .right a span{
 
 }
 .project-section .group .project-name2 img{
-    width: 400px;
+    width: 350px;
     aspect-ratio: 16/9;
     object-fit: cover;
     border-radius: 10px;
@@ -199,7 +199,7 @@ nav .right a span{
     flex: 8;
 }
 .project-section .group .project-name3 img{
-    width: 400px;
+    width: 350px;
     aspect-ratio: 16/9;
     object-fit: cover;
     border-radius: 10px;
