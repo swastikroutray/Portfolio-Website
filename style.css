@@ -162,8 +162,8 @@ nav .right a span{
 
 }
 .project-section .group .project-name img{
-    width: 200px;
-    aspect-ratio: 1/1;
+    width: 400px;
+    aspect-ratio: 16/9;
     object-fit: cover;
     border-radius: 10px;
     margin-bottom: 10px;
@@ -181,8 +181,8 @@ nav .right a span{
 
 }
 .project-section .group .project-name2 img{
-    width: 200px;
-    aspect-ratio: 1/1;
+    width: 400px;
+    aspect-ratio: 16/9;
     object-fit: cover;
     border-radius: 10px;
     margin-bottom: 10px;
@@ -199,8 +199,8 @@ nav .right a span{
     flex: 8;
 }
 .project-section .group .project-name3 img{
-    width: 200px;
-    aspect-ratio: 1/1;
+    width: 400px;
+    aspect-ratio: 16/9;
     object-fit: cover;
     border-radius: 10px;
     margin-bottom: 10px;
@@ -227,6 +227,9 @@ nav .right a span{
 .more-name a:hover{
     background-color: var(--link-color);
     transform: translateY(-3px);
+}
+.project-section .group .more-name a{
+    color: var(--background-color);
 }
 /* SECTION 4: Contact */
 .contact-section{
